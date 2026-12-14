@@ -27,6 +27,7 @@
 - filebeat.
 
 Logstash сконфигурирован для приёма по tcp json-сообщений.
+
 Filebeat сконфигурирован для отправки логов docker системы в logstash.
 
 ![1_0](https://github.com/expgt/net-fops-hw-18-3/blob/main/18_3_1_0.png)
